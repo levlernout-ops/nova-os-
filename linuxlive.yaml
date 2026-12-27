@@ -2,19 +2,20 @@
 # Every option is explained at
 # https://docs.linuxlive.com/spec/reference/
 schema_version: 1
-name: Nova OC          # up to 40 characters; shown in the boot menu and About screen
+name: Nova OS          # up to 40 characters; shown in the boot menu and About screen
 version: "0.1"           # keep the quotes
 base: ubuntu             # ubuntu, fedora or debian
-desktop: cinnamon        # gnome, kde or cinnamon
+desktop: gnome        # gnome, kde or cinnamon
 apps:                    # from Flathub; app ids: https://docs.linuxlive.com/spec/catalog/
   - firefox
   - vlc
   - chromium
   - tunderbird
-  - visual studio code
-  - obs studio
+  - vscode
+  - obs-studio
   - gimp
   - krita
+  - kdenlife
 branding:
   wallpaper: assets/wallpaper.png   # PNG, at least 1280x720, with one strong colour
   logo: assets/logo.png             # square PNG of 128, 256 or 512 pixels
